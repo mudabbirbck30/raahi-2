@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raahi | Ride or rent, anywhere in Pakistan</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{navy:'#10233f',deep:'#0b1b32',ink:'#172033',brand:'#f5a524',amber:'#d17c00',mist:'#f8fafc',cream:'#fef9f1'},fontFamily:{sans:['Inter','sans-serif'],head:['Sora','sans-serif']}}}}
+</script>
+<style type="text/tailwindcss">
+.wrap{@apply max-w-[1200px] mx-auto px-5 xl:px-0}
+.tag{@apply text-xs font-bold tracking-[.14em] uppercase text-amber}
+.title{@apply font-head font-bold text-3xl md:text-[42px] leading-tight tracking-tight mt-1}
+.card{@apply bg-white border border-slate-200 rounded-2xl}
+.btn{@apply inline-flex items-center justify-center gap-3 rounded-lg bg-brand text-deep font-semibold text-sm px-5 h-11 hover:brightness-95}
+.field{@apply block w-full mt-2 mb-4 h-12 rounded-lg border border-slate-200 bg-white px-4 text-sm font-normal outline-none focus:border-brand}
+svg.lucide{@apply w-4 h-4 shrink-0}
+</style>
+</head>
+<body class="font-sans grid md:grid-cols-2 min-h-screen bg-[#2b2b2b] text-white"><div class="hidden md:flex flex-col justify-between p-10 bg-cover bg-center" style="background-image:linear-gradient(#0b1b3299,#0b1b32ee),url(images/hero-bg.jpg)"><a href="index.html" class="font-head font-bold text-2xl">Raahi</a><p class="text-2xl font-head">★★★★★<br>“Raahi makes getting around Lahore feel easy, safe and dependable.”<small class="block text-sm mt-3">— Hira, Raahi rider</small></p></div><main class="w-full max-w-md m-auto p-6"><a href="index.html" class="text-xs">← Back to home</a><p class="tag mt-6">Welcome to Raahi</p><h1 id="t" class="title">Good to see you again</h1><div class="grid grid-cols-2 bg-white/10 rounded-lg p-1 my-6"><a href="login.html" id="a" class="text-center py-2 rounded">Log in</a><a href="login.html?signup" id="b" class="text-center py-2 rounded">Sign up</a></div><form onsubmit="event.preventDefault();location='index.html'" class="[&_label]:!text-white [&_input]:text-deep"><div class="su"><label class="text-xs">Full name<input class="field" placeholder="Your full name"></label></div><label class="text-xs font-semibold text-deep">Phone or email<input type="text" required class="field" placeholder="+92 300 0000000"></label><label class="text-xs font-semibold text-deep">Password<input type="password" required class="field" placeholder="At least 8 characters"></label><div class="su"><label class="text-xs">Confirm password<input type="password" class="field" placeholder="Repeat your password"></label></div><button class="btn w-full" id="go">Log in</button></form><p class="text-xs text-center mt-6">Need help? <a class="text-brand" href="contact.html">Contact support</a></p></main><script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script><script>lucide.createIcons();const up=location.search==='?signup';document.querySelectorAll('.su').forEach(x=>x.hidden=!up);(up?b:a).classList.add('bg-white','text-deep');if(up){t.textContent='Create your account';go.textContent='Create account'}</script></body></html>

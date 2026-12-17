@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raahi | Ride or rent, anywhere in Pakistan</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{navy:'#10233f',deep:'#0b1b32',ink:'#172033',brand:'#f5a524',amber:'#d17c00',mist:'#f8fafc',cream:'#fef9f1'},fontFamily:{sans:['Inter','sans-serif'],head:['Sora','sans-serif']}}}}
+</script>
+<style type="text/tailwindcss">
+.wrap{@apply max-w-[1200px] mx-auto px-5 xl:px-0}
+.tag{@apply text-xs font-bold tracking-[.14em] uppercase text-amber}
+.title{@apply font-head font-bold text-3xl md:text-[42px] leading-tight tracking-tight mt-1}
+.card{@apply bg-white border border-slate-200 rounded-2xl}
+.btn{@apply inline-flex items-center justify-center gap-3 rounded-lg bg-brand text-deep font-semibold text-sm px-5 h-11 hover:brightness-95}
+.field{@apply block w-full mt-2 mb-4 h-12 rounded-lg border border-slate-200 bg-white px-4 text-sm font-normal outline-none focus:border-brand}
+svg.lucide{@apply w-4 h-4 shrink-0}
+</style>
+</head>
+<body class="font-sans text-ink bg-white">
+
+<header class="sticky top-0 z-20 bg-white/95 border-b border-slate-200">
+  <div class="wrap h-[76px] flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2.5 font-head font-bold text-2xl text-deep"><span class="bg-brand rounded-lg p-2"><i data-lucide="route" class="!w-5 !h-5"></i></span>Raahi</a>
+    <nav id="menu" class="hidden lg:flex absolute lg:static top-full inset-x-0 bg-white flex-col lg:flex-row gap-5 lg:gap-7 p-5 lg:p-0 text-sm font-medium text-slate-700">
+      <a href="rides.html">Rides</a><a href="rent.html">Rent a Car</a><a href="pricing.html" class="font-bold text-deep">Pricing</a><a href="captain.html">Become a Captain</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="flex items-center gap-5">
+      <a href="login.html" class="hidden sm:block text-sm font-semibold">Log in</a>
+      <a href="login.html?signup" class="btn">Sign up</a>
+      <button class="lg:hidden" aria-label="Open menu" onclick="menu.classList.toggle('hidden');menu.classList.toggle('flex')"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header><section class="py-16 bg-blue-50"><div class="wrap"><p class="text-xs text-slate-500 mb-8"><a href="index.html">Home</a> / Simple, fixed pricing</p><h1 class="title !text-5xl">Simple, fixed pricing</h1><p class="mt-5 max-w-xl text-slate-600">Clear fares, no surprises. See rates for rides and rentals in your city.</p></div></section><section class="py-16 "><div class="wrap"><div class="flex flex-wrap gap-3 mb-8"><button class="city rounded-full px-4 py-2 text-sm ">Karachi</button><button class="city rounded-full px-4 py-2 text-sm bg-brand">Lahore</button><button class="city rounded-full px-4 py-2 text-sm ">Islamabad</button><button class="city rounded-full px-4 py-2 text-sm ">Rawalpindi</button><button class="city rounded-full px-4 py-2 text-sm ">Faisalabad</button><button class="city rounded-full px-4 py-2 text-sm ">Multan</button></div><h2 class="title mb-6">Ride fares in <span id="cn">Lahore</span></h2><div class="grid lg:grid-cols-[1fr_300px] gap-5 items-start"><div class="card overflow-x-auto"><table class="w-full text-sm text-left"><tr class="bg-mist text-xs uppercase text-slate-500"><th class="p-4">Ride</th><th class="p-4">Base fare</th><th class="p-4">Per km</th><th class="p-4">Per min</th><th class="p-4">Minimum</th></tr><tr class="border-t"><td class="p-4">Bike</td><td class="p-4">Rs. 60</td><td class="p-4">Rs. 18</td><td class="p-4">Rs. 4</td><td class="p-4">Rs. 100</td></tr><tr class="border-t"><td class="p-4">Car</td><td class="p-4">Rs. 150</td><td class="p-4">Rs. 29</td><td class="p-4">Rs. 5</td><td class="p-4">Rs. 150</td></tr><tr class="border-t"><td class="p-4">AC Car</td><td class="p-4">Rs. 220</td><td class="p-4">Rs. 40</td><td class="p-4">Rs. 6</td><td class="p-4">Rs. 200</td></tr><tr class="border-t"><td class="p-4">Rickshaw</td><td class="p-4">Rs. 100</td><td class="p-4">Rs. 51</td><td class="p-4">Rs. 7</td><td class="p-4">Rs. 250</td></tr></table></div><form class="bg-navy text-white rounded-2xl p-5" onsubmit="event.preventDefault();fare.hidden=false"><h3 class="font-semibold mb-4">Estimate your fare</h3><label class="text-xs font-semibold text-deep"><span class="text-white">Pickup</span><input type="text" required class="field" placeholder="Gulberg, Lahore"></label><label class="text-xs font-semibold text-deep"><span class="text-white">Drop-off</span><input type="text" required class="field" placeholder="DHA Phase 5"></label><button class="btn w-full">Estimate fare</button><p id="fare" class="mt-4 text-brand font-bold text-xl">Rs. 420–480</p></form></div></div></section><section class="py-16 bg-mist"><div class="wrap"><h2 class="title mb-6">Rental prices</h2><div class="card overflow-x-auto"><table class="w-full text-sm text-left"><tr class="bg-mist text-xs uppercase text-slate-500"><th class="p-4">Car type</th><th class="p-4">Self-drive / day</th><th class="p-4">With driver / day</th><th class="p-4">Per week</th></tr><tr class="border-t"><td class="p-4">Hatchback</td><td class="p-4">Rs. 4,500</td><td class="p-4">Rs. 6,000</td><td class="p-4">Rs. 28,000</td></tr><tr class="border-t"><td class="p-4">Sedan</td><td class="p-4">Rs. 8,500</td><td class="p-4">Rs. 10,500</td><td class="p-4">Rs. 52,000</td></tr><tr class="border-t"><td class="p-4">SUV</td><td class="p-4">Rs. 18,000</td><td class="p-4">Rs. 21,000</td><td class="p-4">Rs. 110,000</td></tr><tr class="border-t"><td class="p-4">Van</td><td class="p-4">Rs. 20,000</td><td class="p-4">Rs. 23,500</td><td class="p-4">Rs. 125,000</td></tr></table></div></div></section><section class="py-16 "><div class="wrap"><h2 class="title text-center mb-10">Where we operate</h2><div class="grid md:grid-cols-[2fr_1fr] gap-5"><div class="bg-blue-50 rounded-2xl grid place-items-center h-72"><i data-lucide="map"></i></div><ul class="text-sm"><li class="flex justify-between border-b py-3">Lahore<span class="text-green-600">Live</span></li><li class="flex justify-between border-b py-3">Islamabad<span class="text-green-600">Live</span></li><li class="flex justify-between border-b py-3">Rawalpindi<span class="text-green-600">Live</span></li><li class="flex justify-between border-b py-3">Faisalabad<span class="text-green-600">Live</span></li><li class="flex justify-between border-b py-3">Multan<span class="text-green-600">Live</span></li><li class="flex justify-between py-3">Peshawar<span class="text-amber">Coming soon</span></li></ul></div></div></section><section class="py-16 bg-mist"><div class="wrap"><div class="max-w-2xl mx-auto"><details class="border-b py-4"><summary class="cursor-pointer font-semibold text-sm">How do I book a ride?</summary><p class="text-sm text-slate-500 mt-3">Enter your pickup and drop-off, choose a ride type and confirm.</p></details><details class="border-b py-4"><summary class="cursor-pointer font-semibold text-sm">Can I pay in cash?</summary><p class="text-sm text-slate-500 mt-3">Yes. You can also pay by card, Easypaisa or JazzCash.</p></details><details class="border-b py-4"><summary class="cursor-pointer font-semibold text-sm">Are Raahi captains verified?</summary><p class="text-sm text-slate-500 mt-3">Every captain passes identity and vehicle checks.</p></details><details class="border-b py-4"><summary class="cursor-pointer font-semibold text-sm">Can I cancel my booking?</summary><p class="text-sm text-slate-500 mt-3">Yes, you can cancel before your trip starts.</p></details></div></div></section><section class="py-16 bg-brand text-navy"><div class="wrap"><div class="flex flex-wrap justify-between items-center gap-5"><div><h2 class="title">Ready to move with Raahi?</h2><p class="mt-2">Book a safe, reliable ride in just a few taps.</p></div><a href="index.html" class="btn !bg-navy !text-white">Book a ride <i data-lucide="arrow-right"></i></a></div></div></section><footer id="footer" class="bg-deep text-slate-400 text-sm pt-16 pb-8">
+  <div class="wrap">
+    <div class="grid grid-cols-2 md:grid-cols-[2.2fr_1.2fr_1.2fr_1fr] gap-8">
+      <div class="col-span-2 md:col-span-1">
+        <div class="inline-flex flex-col items-center font-head font-bold text-xs text-white"><span class="bg-brand text-deep rounded-lg p-2"><i data-lucide="route" class="!w-5 !h-5"></i></span>Raahi</div>
+        <p class="mt-5 max-w-[310px] text-base leading-6">Ride or rent, anywhere in Pakistan. Safe, simple and always there when you need us.</p>
+        <div class="flex gap-3 mt-6 text-white">
+          <a href="#" aria-label="Email" class="border border-white/20 rounded-full p-2"><i data-lucide="at-sign"></i></a>
+          <a href="#" aria-label="Chat" class="border border-white/20 rounded-full p-2"><i data-lucide="message-circle"></i></a>
+          <a href="#" aria-label="Send" class="border border-white/20 rounded-full p-2"><i data-lucide="send"></i></a>
+        </div>
+      </div>
+      <div class="space-y-3"><h3 class="text-brand font-semibold">Company</h3><a class="block" href="about.html">About</a><a class="block" href="about.html">Careers</a><a class="block" href="about.html">Press</a><a class="block" href="contact.html">Contact</a></div>
+      <div class="space-y-3"><h3 class="text-brand font-semibold">Services</h3><a class="block" href="rides.html">Bike</a><a class="block" href="rides.html">Car</a><a class="block" href="rides.html">AC Car</a><a class="block" href="rent.html">Car Rental</a></div>
+      <div class="space-y-3"><h3 class="text-brand font-semibold">Support</h3><a class="block" href="contact.html">Help center</a><a class="block" href="rides.html">Safety</a><a class="block" href="contact.html">Terms</a><a class="block" href="contact.html">Privacy</a></div>
+    </div>
+    <div class="border-t border-white/15 mt-14 pt-7 flex justify-between text-xs"><p>© 2026 Raahi. All rights reserved.</p><p class="flex items-center gap-2">English <i data-lucide="chevron-down"></i></p></div>
+  </div>
+</footer><script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script><script>lucide.createIcons();document.querySelectorAll('.city').forEach(b=>b.onclick=()=>{document.querySelectorAll('.city').forEach(x=>x.classList.toggle('bg-brand',x==b));cn.textContent=b.textContent});</script></body></html>
